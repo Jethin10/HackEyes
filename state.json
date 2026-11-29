@@ -171,9 +171,9 @@
         "model": "unstop-detail-api",
         "confidence": 1,
         "needs_review": false,
-        "parsed_at": "2026-11-29T10:48:45.474Z"
+        "parsed_at": "2026-11-29T20:45:19.291Z"
       },
-      "source_hash": "sha256:f1e4d60c9d97db05b68845da2feaac301e443fbb9f40bc4a52f9735a651d2e75",
+      "source_hash": "sha256:49649d2d0eb3a48ab559923608572be57ff0013e3e77eb0014de70c62cc26927",
       "last_seen": "2026-08-23T21:40:37.502Z",
       "sent": [
         "r2:T-7d",
@@ -240,9 +240,9 @@
         "model": "unstop-detail-api",
         "confidence": 1,
         "needs_review": false,
-        "parsed_at": "2026-11-29T10:48:45.474Z"
+        "parsed_at": "2026-11-29T20:45:19.291Z"
       },
-      "source_hash": "sha256:927c100b17eef6756d2cac179e2c471d6f396c046cfac36ea663527c94fc36a8",
+      "source_hash": "sha256:ae41c28bc1fb4735f4f9ddd2664701430d8f0343aa499490b451d7df3795e167",
       "last_seen": "2026-08-23T21:40:45.048Z",
       "sent": [
         "r2:T-7d",
@@ -657,7 +657,7 @@
       ],
       "prize_inr": 10800000,
       "rounds": [],
-      "last_seen": "2026-11-29T10:48:45.474Z"
+      "last_seen": "2026-11-29T20:45:19.291Z"
     },
     {
       "id": "devpost-kiroween-2026",
@@ -693,7 +693,7 @@
       ],
       "prize_inr": 702000,
       "rounds": [],
-      "last_seen": "2026-11-29T10:48:45.474Z"
+      "last_seen": "2026-11-29T20:45:19.291Z"
     },
     {
       "id": "devpost-qnx-global-hackathon",
@@ -711,7 +711,7 @@
       ],
       "prize_inr": 4500000,
       "rounds": [],
-      "last_seen": "2026-11-29T10:48:45.474Z"
+      "last_seen": "2026-11-29T20:45:19.291Z"
     },
     {
       "id": "mlh-solana-hackathon",
@@ -779,7 +779,7 @@
       ],
       "prize_inr": 2700000,
       "rounds": [],
-      "last_seen": "2026-11-29T10:48:45.474Z"
+      "last_seen": "2026-11-29T20:45:19.291Z"
     },
     {
       "id": "devpost-open-agentic-web-challenge",
@@ -797,7 +797,7 @@
       ],
       "prize_inr": 900000,
       "rounds": [],
-      "last_seen": "2026-11-29T10:48:45.474Z"
+      "last_seen": "2026-11-29T20:45:19.291Z"
     },
     {
       "id": "devpost-deck-the-pixels",
@@ -815,7 +815,7 @@
       ],
       "prize_inr": 2250000,
       "rounds": [],
-      "last_seen": "2026-11-29T10:48:45.474Z"
+      "last_seen": "2026-11-29T20:45:19.291Z"
     },
     {
       "id": "devpost-cloud9-x-jetbrains-sky-s-the-limit-hackathon-2026",
@@ -833,7 +833,7 @@
       ],
       "prize_inr": 2250000,
       "rounds": [],
-      "last_seen": "2026-11-29T10:48:45.474Z"
+      "last_seen": "2026-11-29T20:45:19.291Z"
     }
   ]
 }
