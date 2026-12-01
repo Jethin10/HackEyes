@@ -171,9 +171,9 @@
         "model": "unstop-detail-api",
         "confidence": 1,
         "needs_review": false,
-        "parsed_at": "2026-12-01T02:47:27.924Z"
+        "parsed_at": "2026-12-01T19:43:48.309Z"
       },
-      "source_hash": "sha256:36486955fbe72fbc74553dd9fec11edab1faf29f56cbd5970b16847d77fd32f7",
+      "source_hash": "sha256:cc208e18814b51ed7cb267bac56dfaf5d4fc97a5bf6d799793017c59582f4ed4",
       "last_seen": "2026-08-23T21:40:37.502Z",
       "sent": [
         "r2:T-7d",
@@ -240,9 +240,9 @@
         "model": "unstop-detail-api",
         "confidence": 1,
         "needs_review": false,
-        "parsed_at": "2026-12-01T02:47:27.924Z"
+        "parsed_at": "2026-12-01T19:43:48.309Z"
       },
-      "source_hash": "sha256:568d01035ba30a36ece950d13d2ab2ace83e8c72b87e4be547562615fa51c689",
+      "source_hash": "sha256:f99f63d57cb55a68e2b566b32b2ac24e7853f0db5b22aa7bf68fd0479ccd323c",
       "last_seen": "2026-08-23T21:40:45.048Z",
       "sent": [
         "r2:T-7d",
@@ -657,7 +657,7 @@
       ],
       "prize_inr": 10800000,
       "rounds": [],
-      "last_seen": "2026-12-01T02:47:27.924Z"
+      "last_seen": "2026-12-01T19:43:48.309Z"
     },
     {
       "id": "devpost-kiroween-2026",
@@ -693,7 +693,7 @@
       ],
       "prize_inr": 702000,
       "rounds": [],
-      "last_seen": "2026-12-01T02:47:27.924Z"
+      "last_seen": "2026-12-01T19:43:48.309Z"
     },
     {
       "id": "devpost-qnx-global-hackathon",
@@ -711,7 +711,7 @@
       ],
       "prize_inr": 4500000,
       "rounds": [],
-      "last_seen": "2026-12-01T02:47:27.924Z"
+      "last_seen": "2026-12-01T19:43:48.309Z"
     },
     {
       "id": "mlh-solana-hackathon",
@@ -797,7 +797,7 @@
       ],
       "prize_inr": 900000,
       "rounds": [],
-      "last_seen": "2026-12-01T02:47:27.924Z"
+      "last_seen": "2026-12-01T19:43:48.309Z"
     },
     {
       "id": "devpost-deck-the-pixels",
@@ -815,7 +815,7 @@
       ],
       "prize_inr": 2250000,
       "rounds": [],
-      "last_seen": "2026-12-01T02:47:27.924Z"
+      "last_seen": "2026-12-01T19:43:48.309Z"
     },
     {
       "id": "devpost-cloud9-x-jetbrains-sky-s-the-limit-hackathon-2026",
@@ -833,7 +833,24 @@
       ],
       "prize_inr": 2250000,
       "rounds": [],
-      "last_seen": "2026-12-01T02:47:27.924Z"
+      "last_seen": "2026-12-01T19:43:48.309Z"
+    },
+    {
+      "id": "devpost-relate-by-neo4j-hackathon",
+      "name": "Relate by Neo4j Hackathon",
+      "source": "devpost",
+      "url": "https://relate.devpost.com/",
+      "detected_by": "discovery",
+      "status": "candidate",
+      "tags": [
+        "databases",
+        "machine learning/ai",
+        "productivity"
+      ],
+      "mode": "online",
+      "location": "Online",
+      "rounds": [],
+      "last_seen": "2026-12-01T19:43:48.309Z"
     }
   ]
 }
