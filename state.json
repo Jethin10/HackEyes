@@ -171,9 +171,9 @@
         "model": "unstop-detail-api",
         "confidence": 1,
         "needs_review": false,
-        "parsed_at": "2026-12-03T00:52:12.677Z"
+        "parsed_at": "2026-12-03T15:10:18.858Z"
       },
-      "source_hash": "sha256:157534df904bdcd5300f24d9f12ff852ef1203721de79cf35c4162303e285c81",
+      "source_hash": "sha256:15154c6f116a1f1682ad4824c65271268d7f3f71498edc953b7c8f89ee6122d5",
       "last_seen": "2026-08-23T21:40:37.502Z",
       "sent": [
         "r2:T-7d",
@@ -240,9 +240,9 @@
         "model": "unstop-detail-api",
         "confidence": 1,
         "needs_review": false,
-        "parsed_at": "2026-12-03T00:52:12.677Z"
+        "parsed_at": "2026-12-03T15:10:18.858Z"
       },
-      "source_hash": "sha256:35f3e91776699a388511619f4d23430535a4d006cd435cc91b0658ac56994842",
+      "source_hash": "sha256:5469f2dcfbb63ac1d6bedad3f580bd0efb4a63b61f2267052a069b1550207494",
       "last_seen": "2026-08-23T21:40:45.048Z",
       "sent": [
         "r2:T-7d",
@@ -657,7 +657,7 @@
       ],
       "prize_inr": 10800000,
       "rounds": [],
-      "last_seen": "2026-12-03T00:52:12.677Z"
+      "last_seen": "2026-12-03T15:10:18.858Z"
     },
     {
       "id": "devpost-kiroween-2026",
@@ -693,7 +693,7 @@
       ],
       "prize_inr": 702000,
       "rounds": [],
-      "last_seen": "2026-12-03T00:52:12.677Z"
+      "last_seen": "2026-12-03T15:10:18.858Z"
     },
     {
       "id": "devpost-qnx-global-hackathon",
@@ -711,7 +711,7 @@
       ],
       "prize_inr": 4500000,
       "rounds": [],
-      "last_seen": "2026-12-03T00:52:12.677Z"
+      "last_seen": "2026-12-03T15:10:18.858Z"
     },
     {
       "id": "mlh-solana-hackathon",
@@ -797,7 +797,7 @@
       ],
       "prize_inr": 900000,
       "rounds": [],
-      "last_seen": "2026-12-03T00:52:12.677Z"
+      "last_seen": "2026-12-03T15:10:18.858Z"
     },
     {
       "id": "devpost-deck-the-pixels",
@@ -833,7 +833,7 @@
       ],
       "prize_inr": 2250000,
       "rounds": [],
-      "last_seen": "2026-12-03T00:52:12.677Z"
+      "last_seen": "2026-12-03T15:10:18.858Z"
     },
     {
       "id": "devpost-relate-by-neo4j-hackathon",
@@ -850,7 +850,7 @@
         "productivity"
       ],
       "rounds": [],
-      "last_seen": "2026-12-03T00:52:12.677Z"
+      "last_seen": "2026-12-03T15:10:18.858Z"
     }
   ]
 }
