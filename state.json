@@ -171,9 +171,9 @@
         "model": "unstop-detail-api",
         "confidence": 1,
         "needs_review": false,
-        "parsed_at": "2026-12-12T17:10:06.282Z"
+        "parsed_at": "2026-12-13T04:44:39.378Z"
       },
-      "source_hash": "sha256:f4e41e3f9805909dbf9f55b485bd537adecc79c3bedf6e72bdefe38fd47ca4c1",
+      "source_hash": "sha256:afde95e1af030788d69073750570ad31494404b752a2f205f321bbb0c74be8dc",
       "last_seen": "2026-08-23T21:40:37.502Z",
       "sent": [
         "r2:T-7d",
@@ -240,9 +240,9 @@
         "model": "unstop-detail-api",
         "confidence": 1,
         "needs_review": false,
-        "parsed_at": "2026-12-12T17:10:06.282Z"
+        "parsed_at": "2026-12-13T04:44:39.378Z"
       },
-      "source_hash": "sha256:89724c40672acd562b04a4cabf3dd6107e4b44b602bf0fec097b6c54c0ea0aa9",
+      "source_hash": "sha256:d1479564e550c784b5aa7bb95b3b184feb098e13c18e16f34c16ff5ac5da6762",
       "last_seen": "2026-08-23T21:40:45.048Z",
       "sent": [
         "r2:T-7d",
@@ -454,7 +454,7 @@
       "source": "devpost",
       "url": "https://start-developer-competition-26.devpost.com/",
       "detected_by": "discovery",
-      "status": "candidate",
+      "status": "passed",
       "mode": "online",
       "location": "Online",
       "tags": [
@@ -657,7 +657,7 @@
       ],
       "prize_inr": 10800000,
       "rounds": [],
-      "last_seen": "2026-12-12T17:10:06.282Z"
+      "last_seen": "2026-12-13T04:44:39.378Z"
     },
     {
       "id": "devpost-kiroween-2026",
@@ -693,7 +693,7 @@
       ],
       "prize_inr": 702000,
       "rounds": [],
-      "last_seen": "2026-12-12T17:10:06.282Z"
+      "last_seen": "2026-12-13T04:44:39.378Z"
     },
     {
       "id": "devpost-qnx-global-hackathon",
@@ -797,7 +797,7 @@
       ],
       "prize_inr": 900000,
       "rounds": [],
-      "last_seen": "2026-12-12T17:10:06.282Z"
+      "last_seen": "2026-12-13T04:44:39.378Z"
     },
     {
       "id": "devpost-deck-the-pixels",
@@ -833,7 +833,7 @@
       ],
       "prize_inr": 2250000,
       "rounds": [],
-      "last_seen": "2026-12-12T17:10:06.282Z"
+      "last_seen": "2026-12-13T04:44:39.378Z"
     },
     {
       "id": "devpost-relate-by-neo4j-hackathon",
@@ -868,7 +868,7 @@
       ],
       "prize_inr": 2700000,
       "rounds": [],
-      "last_seen": "2026-12-12T17:10:06.282Z"
+      "last_seen": "2026-12-13T04:44:39.378Z"
     },
     {
       "id": "devpost-build-with-ai-pico-space-program",
@@ -886,7 +886,7 @@
       ],
       "prize_inr": 4590000,
       "rounds": [],
-      "last_seen": "2026-12-12T17:10:06.282Z"
+      "last_seen": "2026-12-13T04:44:39.378Z"
     },
     {
       "id": "devpost-genhacks",
@@ -904,7 +904,7 @@
       ],
       "prize_inr": 94500,
       "rounds": [],
-      "last_seen": "2026-12-12T17:10:06.282Z"
+      "last_seen": "2026-12-13T04:44:39.378Z"
     }
   ]
 }
