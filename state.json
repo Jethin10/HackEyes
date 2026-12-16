@@ -171,9 +171,9 @@
         "model": "unstop-detail-api",
         "confidence": 1,
         "needs_review": false,
-        "parsed_at": "2026-12-16T06:01:21.891Z"
+        "parsed_at": "2026-12-16T13:39:27.000Z"
       },
-      "source_hash": "sha256:6a302c6a0f1314a7fe1c335cefd68dc88d12ebb6361983ce893ffaafb2bd7d5c",
+      "source_hash": "sha256:16ba238fb67617991eb37c0311d834207bf993843d7dd1ae95cede0cc197e985",
       "last_seen": "2026-08-23T21:40:37.502Z",
       "sent": [
         "r2:T-7d",
@@ -240,9 +240,9 @@
         "model": "unstop-detail-api",
         "confidence": 1,
         "needs_review": false,
-        "parsed_at": "2026-12-16T06:01:21.891Z"
+        "parsed_at": "2026-12-16T13:39:27.000Z"
       },
-      "source_hash": "sha256:6a7a74fcdf1d64be9a6da4e3202abd328e91908ec527b048c6e5a7786e121e8c",
+      "source_hash": "sha256:076926afaa4cb894c60b52f9e22548ecb2d884e01ba6f316c1a4751644bfc04e",
       "last_seen": "2026-08-23T21:40:45.048Z",
       "sent": [
         "r2:T-7d",
@@ -657,7 +657,7 @@
       ],
       "prize_inr": 10800000,
       "rounds": [],
-      "last_seen": "2026-12-16T06:01:21.891Z"
+      "last_seen": "2026-12-16T13:39:27.000Z"
     },
     {
       "id": "devpost-kiroween-2026",
@@ -761,7 +761,7 @@
         "web"
       ],
       "rounds": [],
-      "last_seen": "2026-12-16T06:01:21.891Z"
+      "last_seen": "2026-12-16T13:39:27.000Z"
     },
     {
       "id": "devpost-buildhybridai-2026",
@@ -797,7 +797,7 @@
       ],
       "prize_inr": 900000,
       "rounds": [],
-      "last_seen": "2026-12-16T06:01:21.891Z"
+      "last_seen": "2026-12-16T13:39:27.000Z"
     },
     {
       "id": "devpost-deck-the-pixels",
@@ -833,7 +833,7 @@
       ],
       "prize_inr": 2250000,
       "rounds": [],
-      "last_seen": "2026-12-16T06:01:21.891Z"
+      "last_seen": "2026-12-16T13:39:27.000Z"
     },
     {
       "id": "devpost-relate-by-neo4j-hackathon",
@@ -868,7 +868,7 @@
       ],
       "prize_inr": 2700000,
       "rounds": [],
-      "last_seen": "2026-12-16T06:01:21.891Z"
+      "last_seen": "2026-12-16T13:39:27.000Z"
     },
     {
       "id": "devpost-build-with-ai-pico-space-program",
@@ -886,7 +886,7 @@
       ],
       "prize_inr": 4590000,
       "rounds": [],
-      "last_seen": "2026-12-16T06:01:21.891Z"
+      "last_seen": "2026-12-16T13:39:27.000Z"
     },
     {
       "id": "devpost-genhacks",
@@ -904,7 +904,7 @@
       ],
       "prize_inr": 94500,
       "rounds": [],
-      "last_seen": "2026-12-16T06:01:21.891Z"
+      "last_seen": "2026-12-16T13:39:27.000Z"
     },
     {
       "id": "devpost-slay-hacks",
@@ -922,7 +922,7 @@
       ],
       "prize_inr": 405000,
       "rounds": [],
-      "last_seen": "2026-12-16T06:01:21.891Z"
+      "last_seen": "2026-12-16T13:39:27.000Z"
     }
   ]
 }
