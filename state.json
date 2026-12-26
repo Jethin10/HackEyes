@@ -171,9 +171,9 @@
         "model": "unstop-detail-api",
         "confidence": 1,
         "needs_review": false,
-        "parsed_at": "2026-12-25T18:53:28.358Z"
+        "parsed_at": "2026-12-26T08:54:48.119Z"
       },
-      "source_hash": "sha256:1811a24e04edea8660152713d4df1f9c5b7329c483e9c3d62aaadcfc4a21daea",
+      "source_hash": "sha256:cf082dda79c2eeaf5e42d0e63073b24b00404625573db5f790d68ad17a5a4713",
       "last_seen": "2026-08-23T21:40:37.502Z",
       "sent": [
         "r2:T-7d",
@@ -240,9 +240,9 @@
         "model": "unstop-detail-api",
         "confidence": 1,
         "needs_review": false,
-        "parsed_at": "2026-12-25T18:53:28.358Z"
+        "parsed_at": "2026-12-26T08:54:48.119Z"
       },
-      "source_hash": "sha256:17f6255dd7d8ac376aa5dd21d232d7752c12e69750c595c94a1236a31baa0fec",
+      "source_hash": "sha256:46c77d09aa81d363cf0a46a9bc0610064d2fa7d32826813850cd13b9af01396a",
       "last_seen": "2026-08-23T21:40:45.048Z",
       "sent": [
         "r2:T-7d",
@@ -797,7 +797,7 @@
       ],
       "prize_inr": 900000,
       "rounds": [],
-      "last_seen": "2026-12-25T18:53:28.358Z"
+      "last_seen": "2026-12-26T08:54:48.119Z"
     },
     {
       "id": "devpost-deck-the-pixels",
@@ -833,7 +833,7 @@
       ],
       "prize_inr": 2250000,
       "rounds": [],
-      "last_seen": "2026-12-25T18:53:28.358Z"
+      "last_seen": "2026-12-26T08:54:48.119Z"
     },
     {
       "id": "devpost-relate-by-neo4j-hackathon",
@@ -868,7 +868,7 @@
       ],
       "prize_inr": 2700000,
       "rounds": [],
-      "last_seen": "2026-12-25T18:53:28.358Z"
+      "last_seen": "2026-12-26T08:54:48.119Z"
     },
     {
       "id": "devpost-build-with-ai-pico-space-program",
@@ -886,7 +886,7 @@
       ],
       "prize_inr": 4590000,
       "rounds": [],
-      "last_seen": "2026-12-25T18:53:28.358Z"
+      "last_seen": "2026-12-26T08:54:48.119Z"
     },
     {
       "id": "devpost-genhacks",
@@ -940,7 +940,7 @@
       ],
       "prize_inr": 2781090,
       "rounds": [],
-      "last_seen": "2026-12-25T18:53:28.358Z"
+      "last_seen": "2026-12-26T08:54:48.119Z"
     },
     {
       "id": "devpost-nebius-ai-builder-hackathon",
@@ -958,7 +958,25 @@
       ],
       "prize_inr": 4500000,
       "rounds": [],
-      "last_seen": "2026-12-25T18:53:28.358Z"
+      "last_seen": "2026-12-26T08:54:48.119Z"
+    },
+    {
+      "id": "devpost-zyrelyx-global-ai-hackathon",
+      "name": "Zyrelyx Global AI Hackathon",
+      "source": "devpost",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "detected_by": "discovery",
+      "status": "candidate",
+      "tags": [
+        "machine learning/ai",
+        "open ended",
+        "web"
+      ],
+      "mode": "online",
+      "location": "Online",
+      "prize_inr": 1350000,
+      "rounds": [],
+      "last_seen": "2026-12-26T08:54:48.119Z"
     }
   ]
 }
